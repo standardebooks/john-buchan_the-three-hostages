@@ -68,14 +68,15 @@
 		<link href="https://en.wikipedia.org/wiki/Louis_Gurlitt" refines="#artist" rel="schema:sameAs"/>
 		<link href="https://id.loc.gov/authorities/names/no97063585.html" refines="#artist" rel="schema:sameAs"/>
 		<meta property="role" refines="#artist" scheme="marc:relators">art</meta>
-		<dc:contributor id="transcriber-1">Don Lainson</dc:contributor>
-		<meta property="file-as" refines="#transcriber-1">Lainson, Don</meta>
+		<dc:contributor id="transcriber-1">Donald Lainson</dc:contributor>
+		<meta property="file-as" refines="#transcriber-1">Lainson, Donald</meta>
+		<meta property="schema:alternateName" refines="#transcriber-1">Don Lainson</meta>
 		<meta property="role" refines="#transcriber-1" scheme="marc:relators">trc</meta>
 		<dc:contributor id="transcriber-2">Roy Glashan</dc:contributor>
 		<meta property="file-as" refines="#transcriber-2">Glashan, Roy</meta>
 		<meta property="role" refines="#transcriber-2" scheme="marc:relators">trc</meta>
-		<dc:contributor id="producer-1">Norman Walz</dc:contributor>
-		<meta property="file-as" refines="#producer-1">Walz, Norman</meta>
+		<dc:contributor id="producer-1">Norman C. Walz</dc:contributor>
+		<meta property="file-as" refines="#producer-1">Walz, Norman C.</meta>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">bkp</meta>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">blw</meta>
 		<meta property="role" refines="#producer-1" scheme="marc:relators">cov</meta>
